@@ -1,0 +1,1 @@
+Na pagina Home é onde o usuário pode ver os itens disponíveis para compra e garante acesso a pagina de Produto entre outras
