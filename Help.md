@@ -1,0 +1,1 @@
+Para responder duvidas frequentes ou explicar funcionalidades
